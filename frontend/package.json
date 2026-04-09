@@ -1,0 +1,33 @@
+{
+  "name": "servicehub-frontend",
+  "version": "1.0.0",
+  "description": "Production-ready frontend for ServiceHub - Freelancer & Service Provider Platform",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000",
+    "serve": "python -m http.server 8000",
+    "dev": "http-server -p 8000 -c-1",
+    "build": "echo 'No build step required - production ready'",
+    "test": "echo 'Configure your test runner here'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "your-repo-url"
+  },
+  "keywords": [
+    "freelancer",
+    "service-provider",
+    "platform",
+    "marketplace"
+  ],
+  "author": "Your Company",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.0"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not dead"
+  ]
+}

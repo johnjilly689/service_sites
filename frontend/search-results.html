@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Search Results - Find Trusted Freelancers & Service Providers"
+    />
+    <meta
+      name="keywords"
+      content="freelancer search results, service provider listings, filter by rating, price"
+    />
+    <title>Search Results - ServiceHub</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation Header (Reused from Homepage) -->
+    <header class="navbar sticky">
+      <div class="navbar-container">
+        <div class="navbar-brand">
+          <svg
+            class="logo"
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+          >
+            <circle cx="16" cy="16" r="14" stroke="#2563eb" stroke-width="2" />
+            <path
+              d="M16 8v16M8 16h16"
+              stroke="#2563eb"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="brand-text">ServiceHub</span>
+        </div>
+
+        <div class="navbar-search">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Search services (e.g., Web Developer, Designer...)"
+            aria-label="Search services"
+          />
+          <button class="search-btn" aria-label="Search">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="white"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="navbar-location">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#666"
+            stroke-width="2"
+          >
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <select class="location-select" aria-label="Select location">
+            <option value="delhi">Delhi</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="bangalore">Bangalore</option>
+            <option value="pune">Pune</option>
+            <option value="hyderabad">Hyderabad</option>
+            <option value="all">All Locations</option>
+          </select>
+        </div>
+
+        <div class="navbar-actions">
+          <button class="btn-login" aria-label="Login">Login</button>
+          <button class="btn-signup" aria-label="Sign Up">Sign Up</button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Search Results Container -->
+    <main class="search-results-main">
+      <!-- Breadcrumb Navigation -->
+      <div class="breadcrumb">
+        <div class="breadcrumb-container">
+          <a href="index.html" class="breadcrumb-link">Home</a>
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-current">Web Developer</span>
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-location">Delhi</span>
+        </div>
+      </div>
+
+      <!-- Search Results Header -->
+      <section class="search-results-header">
+        <div class="search-results-header-container">
+          <div class="results-info">
+            <h1 class="results-title">Web Developer</h1>
+            <p class="results-subtitle">
+              Found <span class="result-count">245</span> providers in
+              <span class="result-location">Delhi</span>
+            </p>
+          </div>
+
+          <div class="results-toolbar">
+            <!-- Mobile Filter Toggle -->
+            <button class="btn-filter-toggle" aria-label="Toggle filters">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polygon
+                  points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"
+                ></polygon>
+              </svg>
+              Filters
+            </button>
+
+            <!-- Sort Options -->
+            <select class="sort-select" aria-label="Sort results">
+              <option value="relevance">Relevance (Default)</option>
+              <option value="rating-high">Highest Rating</option>
+              <option value="price-low">Lowest Price</option>
+              <option value="price-high">Highest Price</option>
+              <option value="experience">Most Experience</option>
+              <option value="recent">Most Recent</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Content: Filters + Listings -->
+      <div class="search-results-content">
+        <!-- Sidebar Filters -->
+        <aside class="filters-sidebar">
+          <div class="filters-header">
+            <h2 class="filters-title">Filters</h2>
+            <button class="btn-close-filters" aria-label="Close filters">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Price Range Filter -->
+          <div class="filter-group">
+            <h3 class="filter-group-title">Price Range</h3>
+            <div class="price-filter">
+              <input
+                type="number"
+                class="price-input"
+                id="min-price"
+                placeholder="Min"
+                min="0"
+                max="100000"
+                value="0"
+                aria-label="Minimum price"
+              />
+              <span class="price-separator">-</span>
+              <input
+                type="number"
+                class="price-input"
+                id="max-price"
+                placeholder="Max"
+                min="0"
+                max="100000"
+                value="100000"
+                aria-label="Maximum price"
+              />
+            </div>
+            <div class="price-range-slider">
+              <input
+                type="range"
+                class="range-input"
+                id="price-range-min"
+                min="0"
+                max="100000"
+                value="0"
+                aria-label="Minimum price slider"
+              />
+              <input
+                type="range"
+                class="range-input"
+                id="price-range-max"
+                min="0"
+                max="100000"
+                value="100000"
+                aria-label="Maximum price slider"
+              />
+            </div>
+          </div>
+
+          <!-- Experience Filter -->
+          <div class="filter-group">
+            <h3 class="filter-group-title">Experience</h3>
+            <div class="filter-options">
+              <label class="filter-checkbox">
+                <input type="checkbox" value="entry" aria-label="Entry level" />
+                <span class="checkbox-label">Entry Level (0-2 years)</span>
+              </label>
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="intermediate"
+                  aria-label="Intermediate level"
+                />
+                <span class="checkbox-label">Intermediate (2-5 years)</span>
+              </label>
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="expert"
+                  aria-label="Expert level"
+                />
+                <span class="checkbox-label">Expert (5+ years)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Rating Filter -->
+          <div class="filter-group">
+            <h3 class="filter-group-title">Rating</h3>
+            <div class="filter-options">
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="rating-5"
+                  aria-label="5 star rating"
+                />
+                <span class="checkbox-label">
+                  <span class="stars">★★★★★</span> 5 Star (248)
+                </span>
+              </label>
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="rating-4"
+                  aria-label="4 star rating"
+                />
+                <span class="checkbox-label">
+                  <span class="stars">★★★★</span> 4+ Stars (156)
+                </span>
+              </label>
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="rating-3"
+                  aria-label="3 star rating"
+                />
+                <span class="checkbox-label">
+                  <span class="stars">★★★</span> 3+ Stars (89)
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Availability Filter -->
+          <div class="filter-group">
+            <h3 class="filter-group-title">Availability</h3>
+            <div class="filter-options">
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="available-now"
+                  aria-label="Available now"
+                />
+                <span class="checkbox-label">Available Now</span>
+              </label>
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="available-soon"
+                  aria-label="Available soon"
+                />
+                <span class="checkbox-label">Available Soon</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Skills Filter -->
+          <div class="filter-group">
+            <h3 class="filter-group-title">Skills</h3>
+            <div class="skills-filter">
+              <input
+                type="text"
+                class="skills-search"
+                placeholder="Search skills..."
+                aria-label="Search skills"
+              />
+              <div class="filter-options">
+                <label class="filter-checkbox">
+                  <input
+                    type="checkbox"
+                    value="react"
+                    aria-label="React skill"
+                  />
+                  <span class="checkbox-label">React.js</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" value="vue" aria-label="Vue skill" />
+                  <span class="checkbox-label">Vue.js</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input
+                    type="checkbox"
+                    value="typescript"
+                    aria-label="TypeScript skill"
+                  />
+                  <span class="checkbox-label">TypeScript</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input
+                    type="checkbox"
+                    value="nodejs"
+                    aria-label="Node.js skill"
+                  />
+                  <span class="checkbox-label">Node.js</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input
+                    type="checkbox"
+                    value="python"
+                    aria-label="Python skill"
+                  />
+                  <span class="checkbox-label">Python</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input
+                    type="checkbox"
+                    value="devops"
+                    aria-label="DevOps skill"
+                  />
+                  <span class="checkbox-label">DevOps</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Jobs Completed Filter -->
+          <div class="filter-group">
+            <h3 class="filter-group-title">Jobs Completed</h3>
+            <div class="filter-options">
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="jobs-0-10"
+                  aria-label="0-10 jobs"
+                />
+                <span class="checkbox-label">1-10 Jobs</span>
+              </label>
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="jobs-11-50"
+                  aria-label="11-50 jobs"
+                />
+                <span class="checkbox-label">11-50 Jobs</span>
+              </label>
+              <label class="filter-checkbox">
+                <input
+                  type="checkbox"
+                  value="jobs-50plus"
+                  aria-label="50+ jobs"
+                />
+                <span class="checkbox-label">50+ Jobs</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Clear Filters Button -->
+          <button class="btn-clear-filters">Clear All Filters</button>
+        </aside>
+
+        <!-- Listings Grid -->
+        <section class="listings-section">
+          <div class="listings-container">
+            <!-- Provider Card 1 -->
+            <article class="provider-card">
+              <!-- 1. Profile Header with Save Button -->
+              <div class="provider-header">
+                <div class="provider-avatar">
+                  <img
+                    src="https://i.pravatar.cc/100?img=1"
+                    alt="Alex Johnson"
+                  />
+                </div>
+                <button
+                  class="btn-save-provider"
+                  aria-label="Save provider"
+                  title="Save provider"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                    ></path>
+                  </svg>
+                </button>
+              </div>
+
+              <!-- 2. Name -->
+              <h3 class="provider-name">Alex Johnson</h3>
+
+              <!-- 3. Rating & Reviews -->
+              <div class="provider-rating">
+                <div class="stars-container">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-score">4.9</span>
+                </div>
+                <span class="review-count">(248 reviews)</span>
+              </div>
+
+              <!-- 4. Key Skills Tags -->
+              <div class="provider-skills">
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">MongoDB</span>
+              </div>
+
+              <!-- 5. Location -->
+              <div class="provider-location">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="location-text">Delhi, India</span>
+              </div>
+
+              <!-- 6. Brief Description/Bio -->
+              <p class="provider-bio">
+                Full-stack developer with 5+ years of experience building
+                scalable web applications. Specialized in MERN stack.
+              </p>
+
+              <!-- 7. Experience Level -->
+              <div class="provider-experience">
+                <span class="experience-badge">Expert</span>
+                <span class="experience-text">7+ years experience</span>
+              </div>
+
+              <!-- 8. Availability Status -->
+              <div class="provider-availability">
+                <span class="availability-dot available"></span>
+                <span class="availability-text">Available Now</span>
+              </div>
+
+              <!-- 9. Starting Price & Contact --->.
+              <div class="provider-footer">
+                <div class="provider-price">
+                  <span class="price-label">Starting from</span>
+                  <span class="price-value">₹1,500/hr</span>
+                </div>
+                <button
+                  class="btn-contact-provider"
+                  aria-label="Contact Alex Johnson"
+                >
+                  Contact
+                </button>
+              </div>
+            </article>
+
+            <!-- Provider Card 2 -->
+            <article class="provider-card">
+              <div class="provider-header">
+                <div class="provider-avatar">
+                  <img src="https://i.pravatar.cc/100?img=2" alt="Sarah Tech" />
+                </div>
+                <button
+                  class="btn-save-provider"
+                  aria-label="Save provider"
+                  title="Save provider"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                    ></path>
+                  </svg>
+                </button>
+              </div>
+
+              <h3 class="provider-name">Sarah Tech</h3>
+
+              <div class="provider-rating">
+                <div class="stars-container">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rating-score">4.7</span>
+                </div>
+                <span class="review-count">(156 reviews)</span>
+              </div>
+
+              <div class="provider-skills">
+                <span class="skill-tag">Vue.js</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">AWS</span>
+              </div>
+
+              <div class="provider-location">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="location-text">Mumbai, India</span>
+              </div>
+
+              <p class="provider-bio">
+                Backend specialist with expertise in Python and cloud
+                technologies. 4+ years in production environments.
+              </p>
+
+              <div class="provider-experience">
+                <span class="experience-badge">Intermediate</span>
+                <span class="experience-text">5+ years experience</span>
+              </div>
+
+              <div class="provider-availability">
+                <span class="availability-dot available"></span>
+                <span class="availability-text">Available Now</span>
+              </div>
+
+              <div class="provider-footer">
+                <div class="provider-price">
+                  <span class="price-label">Starting from</span>
+                  <span class="price-value">₹1,200/hr</span>
+                </div>
+                <button
+                  class="btn-contact-provider"
+                  aria-label="Contact Sarah Tech"
+                >
+                  Contact
+                </button>
+              </div>
+            </article>
+
+            <!-- Provider Card 3 -->
+            <article class="provider-card">
+              <div class="provider-header">
+                <div class="provider-avatar">
+                  <img
+                    src="https://i.pravatar.cc/100?img=3"
+                    alt="Mike Developer"
+                  />
+                </div>
+                <button
+                  class="btn-save-provider"
+                  aria-label="Save provider"
+                  title="Save provider"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                    ></path>
+                  </svg>
+                </button>
+              </div>
+
+              <h3 class="provider-name">Mike Developer</h3>
+
+              <div class="provider-rating">
+                <div class="stars-container">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-score">5.0</span>
+                </div>
+                <span class="review-count">(89 reviews)</span>
+              </div>
+
+              <div class="provider-skills">
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">GraphQL</span>
+              </div>
+
+              <div class="provider-location">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="location-text">Bangalore, India</span>
+              </div>
+
+              <p class="provider-bio">
+                Frontend expert focused on modern JavaScript frameworks and
+                performance optimization. Mobile-first approach.
+              </p>
+
+              <div class="provider-experience">
+                <span class="experience-badge">Expert</span>
+                <span class="experience-text">6+ years experience</span>
+              </div>
+
+              <div class="provider-availability">
+                <span class="availability-dot available"></span>
+                <span class="availability-text">Available Now</span>
+              </div>
+
+              <div class="provider-footer">
+                <div class="provider-price">
+                  <span class="price-label">Starting from</span>
+                  <span class="price-value">₹2,000/hr</span>
+                </div>
+                <button
+                  class="btn-contact-provider"
+                  aria-label="Contact Mike Developer"
+                >
+                  Contact
+                </button>
+              </div>
+            </article>
+
+            <!-- Provider Card 4 -->
+            <article class="provider-card">
+              <div class="provider-header">
+                <div class="provider-avatar">
+                  <img src="https://i.pravatar.cc/100?img=4" alt="Emma Code" />
+                </div>
+                <button
+                  class="btn-save-provider"
+                  aria-label="Save provider"
+                  title="Save provider"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                    ></path>
+                  </svg>
+                </button>
+              </div>
+
+              <h3 class="provider-name">Emma Code</h3>
+
+              <div class="provider-rating">
+                <div class="stars-container">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rating-score">4.6</span>
+                </div>
+                <span class="review-count">(112 reviews)</span>
+              </div>
+
+              <div class="provider-skills">
+                <span class="skill-tag">Angular</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">Firebase</span>
+              </div>
+
+              <div class="provider-location">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="location-text">Pune, India</span>
+              </div>
+
+              <p class="provider-bio">
+                Specialized in enterprise-level Angular applications. Strong
+                backend integration experience with REST APIs.
+              </p>
+
+              <div class="provider-experience">
+                <span class="experience-badge">Intermediate</span>
+                <span class="experience-text">4+ years experience</span>
+              </div>
+
+              <div class="provider-availability">
+                <span class="availability-dot unavailable"></span>
+                <span class="availability-text">Available in 3 days</span>
+              </div>
+
+              <div class="provider-footer">
+                <div class="provider-price">
+                  <span class="price-label">Starting from</span>
+                  <span class="price-value">₹1,800/hr</span>
+                </div>
+                <button
+                  class="btn-contact-provider"
+                  aria-label="Contact Emma Code"
+                >
+                  Contact
+                </button>
+              </div>
+            </article>
+
+            <!-- Provider Card 5 -->
+            <article class="provider-card">
+              <div class="provider-header">
+                <div class="provider-avatar">
+                  <img
+                    src="https://i.pravatar.cc/100?img=5"
+                    alt="Raj Full Stack"
+                  />
+                </div>
+                <button
+                  class="btn-save-provider"
+                  aria-label="Save provider"
+                  title="Save provider"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                    ></path>
+                  </svg>
+                </button>
+              </div>
+
+              <h3 class="provider-name">Raj Full Stack</h3>
+
+              <div class="provider-rating">
+                <div class="stars-container">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-score">4.8</span>
+                </div>
+                <span class="review-count">(201 reviews)</span>
+              </div>
+
+              <div class="provider-skills">
+                <span class="skill-tag">MERN</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">Kubernetes</span>
+              </div>
+
+              <div class="provider-location">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="location-text">Hyderabad, India</span>
+              </div>
+
+              <p class="provider-bio">
+                DevOps-focused fullstack developer with containerization
+                expertise. Cloud-native architecture specialist.
+              </p>
+
+              <div class="provider-experience">
+                <span class="experience-badge">Expert</span>
+                <span class="experience-text">8+ years experience</span>
+              </div>
+
+              <div class="provider-availability">
+                <span class="availability-dot available"></span>
+                <span class="availability-text">Available Now</span>
+              </div>
+
+              <div class="provider-footer">
+                <div class="provider-price">
+                  <span class="price-label">Starting from</span>
+                  <span class="price-value">₹2,500/hr</span>
+                </div>
+                <button
+                  class="btn-contact-provider"
+                  aria-label="Contact Raj Full Stack"
+                >
+                  Contact
+                </button>
+              </div>
+            </article>
+
+            <!-- Provider Card 6 -->
+            <article class="provider-card">
+              <div class="provider-header">
+                <div class="provider-avatar">
+                  <img
+                    src="https://i.pravatar.cc/100?img=6"
+                    alt="Nina Junior"
+                  />
+                </div>
+                <button
+                  class="btn-save-provider"
+                  aria-label="Save provider"
+                  title="Save provider"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                    ></path>
+                  </svg>
+                </button>
+              </div>
+
+              <h3 class="provider-name">Nina Junior Dev</h3>
+
+              <div class="provider-rating">
+                <div class="stars-container">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rating-score">4.4</span>
+                </div>
+                <span class="review-count">(67 reviews)</span>
+              </div>
+
+              <div class="provider-skills">
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">JavaScript</span>
+              </div>
+
+              <div class="provider-location">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="location-text">Delhi, India</span>
+              </div>
+
+              <p class="provider-bio">
+                Talented junior developer passionate about React and modern web
+                development. Quick learner and team player.
+              </p>
+
+              <div class="provider-experience">
+                <span class="experience-badge">Entry Level</span>
+                <span class="experience-text">1+ years experience</span>
+              </div>
+
+              <div class="provider-availability">
+                <span class="availability-dot available"></span>
+                <span class="availability-text">Available Now</span>
+              </div>
+
+              <div class="provider-footer">
+                <div class="provider-price">
+                  <span class="price-label">Starting from</span>
+                  <span class="price-value">₹800/hr</span>
+                </div>
+                <button
+                  class="btn-contact-provider"
+                  aria-label="Contact Nina Junior Dev"
+                >
+                  Contact
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Load More Button -->
+          <div class="listings-footer">
+            <button class="btn-load-more">Load More Providers</button>
+            <p class="listings-count">Showing 6 of 245 providers</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="footer-text">Contion Lam - Powered by Modernify</p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/search-results.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

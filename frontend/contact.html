@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact Priya Sharma - Senior Full Stack Developer. Send a message to start your project."
+    />
+    <meta
+      name="keywords"
+      content="contact developer, hire freelancer, project inquiry"
+    />
+    <title>Contact Priya Sharma | ServiceHub</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation Header -->
+    <header class="navbar sticky">
+      <div class="navbar-container">
+        <div class="navbar-brand">
+          <svg
+            class="logo"
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+          >
+            <circle cx="16" cy="16" r="14" stroke="#2563eb" stroke-width="2" />
+            <path
+              d="M16 8v16M8 16h16"
+              stroke="#2563eb"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="brand-text">ServiceHub</span>
+        </div>
+
+        <div class="navbar-actions">
+          <button class="btn-login" aria-label="Login">Login</button>
+          <button class="btn-signup" aria-label="Sign Up">Sign Up</button>
+        </div>
+
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Contact Page Main -->
+    <main class="contact-page-main">
+      <!-- Breadcrumb -->
+      <div class="breadcrumb">
+        <div class="breadcrumb-container">
+          <a href="index.html" class="breadcrumb-link">Home</a>
+          <span class="breadcrumb-separator">/</span>
+          <a href="search-results.html" class="breadcrumb-link">Search</a>
+          <span class="breadcrumb-separator">/</span>
+          <a href="provider-detail.html" class="breadcrumb-link"
+            >Priya Sharma</a
+          >
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-current">Contact</span>
+        </div>
+      </div>
+
+      <!-- Contact Page Container -->
+      <div class="contact-page-container">
+        <!-- Left Column: Context & Form -->
+        <section class="contact-form-section">
+          <!-- Context Reminder -->
+          <div class="contact-context">
+            <div class="context-avatar">
+              <img src="https://i.pravatar.cc/120?img=47" alt="Priya Sharma" />
+            </div>
+            <div class="context-info">
+              <h1 class="context-title">You are contacting</h1>
+              <h2 class="context-name" id="contact-provider-name">
+                Priya Sharma
+              </h2>
+              <p class="context-role">Senior Full Stack Developer</p>
+              <div class="context-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-info">4.9 (150 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form
+            class="contact-form-focused"
+            id="contactForm"
+            aria-label="Contact form"
+          >
+            <div class="form-section">
+              <h3 class="form-section-title">Your Information</h3>
+
+              <div class="form-group">
+                <label for="contact-fullname" class="form-label"
+                  >Full Name *</label
+                >
+                <input
+                  type="text"
+                  id="contact-fullname"
+                  class="form-input"
+                  placeholder="Enter your full name"
+                  required
+                  aria-required="true"
+                  aria-label="Your full name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label"
+                  >Email Address *</label
+                >
+                <input
+                  type="email"
+                  id="contact-email"
+                  class="form-input"
+                  placeholder="your@email.com"
+                  required
+                  aria-required="true"
+                  aria-label="Your email address"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-phone" class="form-label"
+                  >Phone Number</label
+                >
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  class="form-input"
+                  placeholder="+91 XXXXXXXXXX"
+                  aria-label="Your phone number"
+                />
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3 class="form-section-title">Project Details</h3>
+
+              <div class="form-group">
+                <label for="contact-project-title" class="form-label"
+                  >Project Title *</label
+                >
+                <input
+                  type="text"
+                  id="contact-project-title"
+                  class="form-input"
+                  placeholder="e.g., E-Commerce Platform, Web App, etc."
+                  required
+                  aria-required="true"
+                  aria-label="Project title"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-project-desc" class="form-label"
+                  >Project Description *</label
+                >
+                <textarea
+                  id="contact-project-desc"
+                  class="form-textarea"
+                  rows="6"
+                  placeholder="Please describe your project in detail:&#10;- What is the main purpose?&#10;- What features do you need?&#10;- Who are your users?&#10;- Any technical preferences?"
+                  required
+                  aria-required="true"
+                  aria-label="Describe your project"
+                ></textarea>
+              </div>
+
+              <p class="form-hint">
+                💡 The more details you provide, the better I can estimate and
+                plan your project.
+              </p>
+            </div>
+
+            <div class="form-section">
+              <h3 class="form-section-title">Project Scope</h3>
+
+              <div class="form-group">
+                <label for="contact-budget" class="form-label"
+                  >Budget Range *</label
+                >
+                <select
+                  id="contact-budget"
+                  class="form-select"
+                  required
+                  aria-required="true"
+                  aria-label="Select budget range"
+                >
+                  <option value="">-- Select budget range --</option>
+                  <option value="10000-25000">₹10,000 - ₹25,000</option>
+                  <option value="25000-50000">₹25,000 - ₹50,000</option>
+                  <option value="50000-100000">₹50,000 - ₹100,000</option>
+                  <option value="100000-250000">₹100,000 - ₹250,000</option>
+                  <option value="250000+">₹250,000+</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-timeline" class="form-label"
+                  >Timeline *</label
+                >
+                <select
+                  id="contact-timeline"
+                  class="form-select"
+                  required
+                  aria-required="true"
+                  aria-label="Select project timeline"
+                >
+                  <option value="">-- Select timeline --</option>
+                  <option value="urgent">Urgent - 1 to 2 weeks</option>
+                  <option value="short">Short-term - 1 month</option>
+                  <option value="medium">Medium-term - 1 to 3 months</option>
+                  <option value="long">Long-term - 3+ months</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-expertise" class="form-label"
+                  >Required Expertise *</label
+                >
+                <div class="checkbox-group">
+                  <label class="checkbox-wrapper">
+                    <input
+                      type="checkbox"
+                      name="expertise"
+                      value="frontend"
+                      aria-label="Frontend development"
+                    />
+                    <span class="checkbox-label">Frontend Development</span>
+                  </label>
+                  <label class="checkbox-wrapper">
+                    <input
+                      type="checkbox"
+                      name="expertise"
+                      value="backend"
+                      aria-label="Backend development"
+                    />
+                    <span class="checkbox-label">Backend Development</span>
+                  </label>
+                  <label class="checkbox-wrapper">
+                    <input
+                      type="checkbox"
+                      name="expertise"
+                      value="fullstack"
+                      aria-label="Full-stack development"
+                    />
+                    <span class="checkbox-label">Full-Stack Development</span>
+                  </label>
+                  <label class="checkbox-wrapper">
+                    <input
+                      type="checkbox"
+                      name="expertise"
+                      value="database"
+                      aria-label="Database design"
+                    />
+                    <span class="checkbox-label">Database Design</span>
+                  </label>
+                  <label class="checkbox-wrapper">
+                    <input
+                      type="checkbox"
+                      name="expertise"
+                      value="devops"
+                      aria-label="DevOps"
+                    />
+                    <span class="checkbox-label">DevOps & Deployment</span>
+                  </label>
+                  <label class="checkbox-wrapper">
+                    <input
+                      type="checkbox"
+                      name="expertise"
+                      value="consulting"
+                      aria-label="Consulting"
+                    />
+                    <span class="checkbox-label">Consulting & Review</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <div class="form-group">
+                <label class="checkbox-wrapper agreement">
+                  <input
+                    type="checkbox"
+                    id="contact-agree"
+                    required
+                    aria-required="true"
+                    aria-label="Agree to terms"
+                  />
+                  <span class="checkbox-label">
+                    I agree to the
+                    <a href="#" class="link">Terms of Service</a> and
+                    <a href="#" class="link">Privacy Policy</a>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              class="btn-send-contact"
+              aria-label="Send your message"
+            >
+              Send Message
+            </button>
+
+            <div class="form-footer">
+              <p class="footer-text">
+                📧 Priya typically responds within <strong>2 hours</strong>
+              </p>
+            </div>
+          </form>
+
+          <!-- Alternatives -->
+          <div class="contact-alternatives">
+            <p class="alternatives-title">Other ways to connect</p>
+            <div class="alternative-buttons">
+              <button
+                class="btn-alternative"
+                aria-label="Save provider for later"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"
+                  ></path>
+                  <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                  <polyline points="7 3 7 8 15 8"></polyline>
+                </svg>
+                Save for Later
+              </button>
+              <button
+                class="btn-alternative"
+                aria-label="Share provider profile"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+                Share Profile
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Column: Provider Preview Card -->
+        <aside class="contact-page-preview">
+          <div class="preview-card">
+            <div class="preview-header">
+              <img
+                src="https://i.pravatar.cc/200?img=47"
+                alt="Priya Sharma"
+                class="preview-avatar"
+              />
+            </div>
+
+            <div class="preview-content">
+              <h3 class="preview-name">Priya Sharma</h3>
+              <p class="preview-title">Senior Full Stack Developer</p>
+
+              <div class="preview-rating">
+                <div class="stars-container">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rating-value">4.9</span>
+                </div>
+                <p class="rating-meta">150 reviews</p>
+              </div>
+
+              <div class="preview-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Experience</span>
+                  <span class="stat-value">7+ years</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">120+</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Success Rate</span>
+                  <span class="stat-value">98%</span>
+                </div>
+              </div>
+
+              <div class="preview-skills">
+                <h4 class="skills-title">Key Skills</h4>
+                <div class="skills-list">
+                  <span class="skill">React.js</span>
+                  <span class="skill">Node.js</span>
+                  <span class="skill">Python</span>
+                  <span class="skill">MongoDB</span>
+                  <span class="skill">AWS</span>
+                  <span class="skill">Docker</span>
+                </div>
+              </div>
+
+              <div class="preview-pricing">
+                <h4 class="pricing-title">Pricing</h4>
+                <p class="pricing-rate">₹1,500/hour</p>
+                <p class="pricing-projects">Projects from ₹50,000</p>
+              </div>
+
+              <div class="preview-availability">
+                <p class="availability-status">
+                  <span class="status-dot available"></span>
+                  Available Now
+                </p>
+                <p class="response-time">Responds within 2 hours</p>
+              </div>
+
+              <div class="preview-location">
+                <p class="location-text">📍 Delhi, India</p>
+              </div>
+
+              <div class="preview-actions">
+                <a href="provider-detail.html" class="btn-view-profile"
+                  >View Full Profile</a
+                >
+              </div>
+            </div>
+
+            <!-- Quick Facts -->
+            <div class="preview-facts">
+              <h4 class="facts-title">Quick Facts</h4>
+              <ul class="facts-list">
+                <li>✓ Verified professional</li>
+                <li>✓ Payment protected</li>
+                <li>✓ Secure messaging</li>
+                <li>✓ Satisfaction guaranteed</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- FAQ Sidebar -->
+          <div class="sidebar-faq">
+            <h4 class="sidebar-title">Common Questions</h4>
+            <div class="faq-mini">
+              <details class="faq-mini-item">
+                <summary class="faq-mini-question">
+                  How long does a response take?
+                </summary>
+                <p class="faq-mini-answer">
+                  Usually within 2 hours during business hours
+                </p>
+              </details>
+              <details class="faq-mini-item">
+                <summary class="faq-mini-question">
+                  How secure is my information?
+                </summary>
+                <p class="faq-mini-answer">
+                  All communications are encrypted and secure on ServiceHub
+                </p>
+              </details>
+              <details class="faq-mini-item">
+                <summary class="faq-mini-question">
+                  What if I'm not satisfied?
+                </summary>
+                <p class="faq-mini-answer">
+                  Our guarantee ensures your satisfaction or full refund
+                </p>
+              </details>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="footer-text">Contion Lam - Powered by Modernify</p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/contact.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Find Trusted Freelancers & Service Providers Near You. Connect with Web Developers, Designers, Tutors, and more."
+    />
+    <meta
+      name="keywords"
+      content="freelancer, service provider, web developer, designer, tutor, local services"
+    />
+    <meta name="author" content="Your Company Name" />
+    <title>Find Trusted Freelancers & Service Providers Near You</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation Header -->
+    <header class="navbar sticky">
+      <div class="navbar-container">
+        <div class="navbar-brand">
+          <svg
+            class="logo"
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+          >
+            <circle cx="16" cy="16" r="14" stroke="#2563eb" stroke-width="2" />
+            <path
+              d="M16 8v16M8 16h16"
+              stroke="#2563eb"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="brand-text">ServiceHub</span>
+        </div>
+
+        <div class="navbar-search">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Search services (e.g., Web Developer, Designer...)"
+            aria-label="Search services"
+          />
+          <button class="search-btn" aria-label="Search">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="white"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="navbar-location">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#666"
+            stroke-width="2"
+          >
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <select class="location-select" aria-label="Select location">
+            <option value="delhi">Delhi</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="bangalore">Bangalore</option>
+            <option value="pune">Pune</option>
+            <option value="hyderabad">Hyderabad</option>
+            <option value="all">All Locations</option>
+          </select>
+        </div>
+
+        <div class="navbar-actions">
+          <button class="btn-login" aria-label="Login">Login</button>
+          <button class="btn-signup" aria-label="Sign Up">Sign Up</button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Find Trusted Freelancers & Service Providers Near You
+        </h1>
+        <p class="hero-subtitle">
+          Find Trusted Freelancers & Service Providers Near You
+        </p>
+
+        <div class="hero-search-container">
+          <input
+            type="text"
+            class="hero-search-input"
+            placeholder="Search services (e.g., Web Developer, Designer...)"
+            aria-label="Search services"
+          />
+          <button class="hero-search-btn" aria-label="Search">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="white"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Grid Section -->
+    <section class="categories">
+      <div class="categories-container">
+        <h2 class="section-title">Browse by Category</h2>
+        <div class="categories-grid">
+          <!-- Web Developer -->
+          <div class="category-card" data-category="web-developer">
+            <div class="category-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect
+                  x="8"
+                  y="10"
+                  width="32"
+                  height="28"
+                  rx="2"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                />
+                <path
+                  d="M8 18h32M16 26h16M16 32h8"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3 class="category-name">Web Developer</h3>
+            <p class="category-desc">Build and maintain websites</p>
+          </div>
+
+          <!-- Designer -->
+          <div class="category-card" data-category="designer">
+            <div class="category-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <path
+                  d="M12 40c-3-2-4-6-4-10V14c0-4 1-8 4-10h24c3 2 4 6 4 10v16c0 4-1 8-4 10H12Z"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                />
+                <path d="M20 18h8v8h-8v-8Z" stroke="#2563eb" stroke-width="2" />
+              </svg>
+            </div>
+            <h3 class="category-name">Designer</h3>
+            <p class="category-desc">Create stunning visuals</p>
+          </div>
+
+          <!-- Tutor -->
+          <div class="category-card" data-category="tutor">
+            <div class="category-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <path
+                  d="M24 8L6 18v14c0 8 18 10 18 10s18-2 18-10V18L24 8Z"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="24"
+                  cy="25"
+                  r="3"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                />
+              </svg>
+            </div>
+            <h3 class="category-name">Tutor</h3>
+            <p class="category-desc">Learn from experts</p>
+          </div>
+
+          <!-- Stats/Analytics -->
+          <div class="category-card" data-category="stats">
+            <div class="category-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect
+                  x="10"
+                  y="20"
+                  width="6"
+                  height="16"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                />
+                <rect
+                  x="21"
+                  y="12"
+                  width="6"
+                  height="24"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                />
+                <rect
+                  x="32"
+                  y="28"
+                  width="6"
+                  height="8"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                />
+              </svg>
+            </div>
+            <h3 class="category-name">Stats</h3>
+            <p class="category-desc">Analytics & insights</p>
+          </div>
+
+          <!-- Furies (Custom Services) -->
+          <div class="category-card" data-category="furies">
+            <div class="category-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle
+                  cx="16"
+                  cy="20"
+                  r="4"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                />
+                <path
+                  d="M20 20L32 10M32 10L28 16M32 10L36 20"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="category-name">Furies</h3>
+            <p class="category-desc">Quick & speedy services</p>
+          </div>
+
+          <!-- Other Services -->
+          <div class="category-card" data-category="other">
+            <div class="category-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="14"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                />
+                <path
+                  d="M24 16v8M20 24h8"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3 class="category-name">Other</h3>
+            <p class="category-desc">Explore more services</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+      <div class="how-it-works-container">
+        <h2 class="section-title">How It Works</h2>
+        <div class="steps-container">
+          <!-- Step 1: Search -->
+          <div class="step">
+            <div class="step-icon">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <circle
+                  cx="20"
+                  cy="20"
+                  r="12"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                />
+                <path
+                  d="m30 30 16 16"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3 class="step-title">Search</h3>
+            <p class="step-desc">
+              Search services (e.g. Web Developer, Designer...)
+            </p>
+          </div>
+
+          <div class="step-arrow">
+            <svg width="40" height="24" viewBox="0 0 40 24" fill="none">
+              <path
+                d="M2 12h36M32 6l6 6-6 6"
+                stroke="#cbd5e1"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <!-- Step 2: Compare -->
+          <div class="step">
+            <div class="step-icon">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <rect
+                  x="8"
+                  y="10"
+                  width="16"
+                  height="28"
+                  rx="2"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                />
+                <rect
+                  x="32"
+                  y="10"
+                  width="16"
+                  height="28"
+                  rx="2"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                />
+                <line
+                  x1="12"
+                  y1="16"
+                  x2="20"
+                  y2="16"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                />
+                <line
+                  x1="36"
+                  y1="20"
+                  x2="44"
+                  y2="20"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                />
+              </svg>
+            </div>
+            <h3 class="step-title">Compare</h3>
+            <p class="step-desc">Compare the freelancers & Service providers</p>
+          </div>
+
+          <div class="step-arrow">
+            <svg width="40" height="24" viewBox="0 0 40 24" fill="none">
+              <path
+                d="M2 12h36M32 6l6 6-6 6"
+                stroke="#cbd5e1"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <!-- Step 3: Contact -->
+          <div class="step">
+            <div class="step-icon">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <path
+                  d="M28 44c-9.6 0-18-4-18-8V16c0-4 8.4-8 18-8s18 4 18 8v20c0 4-8.4 8-18 8Z"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="28"
+                  cy="24"
+                  r="3"
+                  stroke="#2563bb"
+                  stroke-width="2"
+                />
+              </svg>
+            </div>
+            <h3 class="step-title">Contact</h3>
+            <p class="step-desc">Contact us with all to set your answers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Categories Section -->
+    <section class="additional-categories">
+      <div class="additional-categories-container">
+        <div class="categories-columns">
+          <!-- Column 1: Categories -->
+          <div class="category-column">
+            <h3 class="column-title">Categories</h3>
+            <ul class="category-list">
+              <li><a href="#" class="category-link">Web Developer</a></li>
+              <li><a href="#" class="category-link">Designer</a></li>
+              <li><a href="#" class="category-link">Tutor</a></li>
+              <li><a href="#" class="category-link">Furn</a></li>
+              <li><a href="#" class="category-link">Comissinology</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Categories -->
+          <div class="category-column">
+            <h3 class="column-title">Categories</h3>
+            <ul class="category-list">
+              <li><a href="#" class="category-link">Designer</a></li>
+              <li><a href="#" class="category-link">Processing</a></li>
+              <li><a href="#" class="category-link">Engineering</a></li>
+              <li><a href="#" class="category-link">Listening</a></li>
+              <li><a href="#" class="category-link">Preser Provider</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Crawlable -->
+          <div class="category-column">
+            <h3 class="column-title">Crawlable</h3>
+            <ul class="category-list">
+              <li><a href="#" class="category-link">Delhi</a></li>
+              <li><a href="#" class="category-link">Contact</a></li>
+              <li><a href="#" class="category-link">Press</a></li>
+              <li><a href="#" class="category-link">Crawlable Links</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Newsletter -->
+          <div class="category-column newsletter-column">
+            <h3 class="column-title">Newsletter</h3>
+            <p class="newsletter-desc">
+              Sign up for our countries, ondsons, and newsletter and more.
+            </p>
+            <form class="newsletter-form" aria-label="Newsletter signup">
+              <input
+                type="email"
+                class="newsletter-input"
+                placeholder="Email address"
+                required
+                aria-label="Email address"
+              />
+              <button type="submit" class="btn-newsletter" aria-label="Sign Up">
+                Sign Up
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="footer-text">Contion Lam - Powered by Modernify</p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
